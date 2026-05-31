@@ -1,0 +1,9 @@
+Integrantes del equipo
+======================
+- Danilo Cortes Saavedra
+- Edisson Steven Bustos Galeano
+- David Ricardo Grandas Cárdenas
+
+Curso: Testing y Validación de Software
+Programa: Maestría en Ingeniería de Software - Universidad de La Sabana
+Año: 2025
